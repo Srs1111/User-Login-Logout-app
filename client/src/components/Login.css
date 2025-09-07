@@ -1,0 +1,31 @@
+.login-container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-align: center;
+  color: #101357;
+  font-weight: 500;
+  margin-top: 25px;
+  background-color: azure;
+}
+
+.login-btn {
+  padding: 8px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: #e2cbd1;
+  border-radius: 2px;
+  color: rgb(26, 20, 10);
+  font-size: 12x;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background-color: #f44336;
+  color: white;
+  border: 0px solid #d8c6c6;
+  font-size: 15px;
+  padding: 5px;
+}

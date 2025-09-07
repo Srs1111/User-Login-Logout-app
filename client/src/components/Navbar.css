@@ -1,0 +1,12 @@
+.navbar {
+  padding: 10px;
+  background: #eee;
+  font-family: "Roboto";
+}
+
+.navbar-title {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #101357;
+  font-family: "Roboto";
+}

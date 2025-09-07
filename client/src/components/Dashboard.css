@@ -1,0 +1,24 @@
+.dashboard-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #9e8d8d;
+  border-radius: 5px;
+  font-family: "Roboto";
+  margin-top: 25px;
+  background-color: #fff5d7;
+}
+
+.dashboard-title {
+  color: #101357;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 500;
+  font-family: "Roboto";
+}
+
+.dashboard-message {
+  color: rgb(198, 45, 88);
+  font-size: 18px;
+}
