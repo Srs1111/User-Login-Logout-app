@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 
 import "./Login.css";
 
+//Login handling
 function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -26,7 +27,7 @@ function Login() {
       setLoggedIn(false);
     }
   };
-
+  //Logout Handling
   const handleLogout = async () => {
     try {
       const res = await axios.post(

@@ -3,6 +3,7 @@ import axios from "axios";
 import { useNavigate } from "react-router-dom";
 import "./Register.css";
 
+//Handling the New User Register
 function Register() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");

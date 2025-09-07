@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./Dashboard.css";
 
+//Function for Dashboard
 function Dashboard() {
   const [message, setMessage] = useState("");
 
